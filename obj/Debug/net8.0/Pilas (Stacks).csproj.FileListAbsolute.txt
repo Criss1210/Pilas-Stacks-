@@ -1,0 +1,14 @@
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\bin\Debug\net8.0\Pilas (Stacks).exe
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\bin\Debug\net8.0\Pilas (Stacks).deps.json
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\bin\Debug\net8.0\Pilas (Stacks).runtimeconfig.json
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\bin\Debug\net8.0\Pilas (Stacks).dll
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\bin\Debug\net8.0\Pilas (Stacks).pdb
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\Pilas (Stacks).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\Pilas (Stacks).AssemblyInfoInputs.cache
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\Pilas (Stacks).AssemblyInfo.cs
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\Pilas (Stacks).csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\Pilas (Stacks).dll
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\refint\Pilas (Stacks).dll
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\Pilas (Stacks).pdb
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\Pilas (Stacks).genruntimeconfig.cache
+C:\Users\User\Documents\Estructura de Datos\Pilas (Stacks)\Pilas (Stacks)\obj\Debug\net8.0\ref\Pilas (Stacks).dll
